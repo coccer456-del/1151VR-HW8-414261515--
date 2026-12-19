@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainScene.unity
+    guid: b971fb15e09c5604d88ace2519704630
+  - enabled: 1
+    path: Assets/Scenes/ClearScene.unity
+    guid: 291a5a4427cbfb44cb5ab3d22643b73f
+  m_configObjects: {}
